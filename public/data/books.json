@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "To Kill a Mockingbird", "author": "Harper Lee", "genre": "Fiction", "isbn": "9780061120084", "publicationYear": 1960, "status": "available", "description": "A young girl in the American South learns about justice and prejudice." },
+  { "id": 2, "title": "1984", "author": "George Orwell", "genre": "Dystopian", "isbn": "9780451524935", "publicationYear": 1949, "status": "borrowed", "description": "A man struggles to think freely under constant government watching." },
+  { "id": 3, "title": "Pride and Prejudice", "author": "Jane Austen", "genre": "Romance", "isbn": "9780141439518", "publicationYear": 1813, "status": "available", "description": "Elizabeth Bennet navigates family, manners and love in Regency England." },
+  { "id": 4, "title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "genre": "Fiction", "isbn": "9780743273565", "publicationYear": 1925, "status": "available", "description": "A mysterious millionaire chases a lost love in 1920s New York." },
+  { "id": 5, "title": "The Hobbit", "author": "J.R.R. Tolkien", "genre": "Fantasy", "isbn": "9780547928227", "publicationYear": 1937, "status": "borrowed", "description": "A quiet hobbit is pulled into a dragon-guarded treasure quest." },
+  { "id": 6, "title": "Brave New World", "author": "Aldous Huxley", "genre": "Dystopian", "isbn": "9780060850524", "publicationYear": 1932, "status": "available", "description": "A future society trades freedom for comfort and stability." },
+  { "id": 7, "title": "A Brief History of Time", "author": "Stephen Hawking", "genre": "Science", "isbn": "9780553380163", "publicationYear": 1988, "status": "available", "description": "An easy-to-read tour of black holes, the Big Bang and time itself." },
+  { "id": 8, "title": "Sapiens", "author": "Yuval Noah Harari", "genre": "History", "isbn": "9780062316110", "publicationYear": 2011, "status": "borrowed", "description": "A short history of how humans came to dominate the planet." },
+  { "id": 9, "title": "Jane Eyre", "author": "Charlotte Bronte", "genre": "Romance", "isbn": "9780141441146", "publicationYear": 1847, "status": "available", "description": "An orphan becomes a governess and faces a dark secret at Thornfield Hall." },
+  { "id": 10, "title": "Dune", "author": "Frank Herbert", "genre": "Science Fiction", "isbn": "9780441172719", "publicationYear": 1965, "status": "available", "description": "A young heir fights for control of a desert planet and its precious spice." },
+  { "id": 11, "title": "The Catcher in the Rye", "author": "J.D. Salinger", "genre": "Fiction", "isbn": "9780316769488", "publicationYear": 1951, "status": "available", "description": "A teenager wanders New York after leaving school." },
+  { "id": 12, "title": "Frankenstein", "author": "Mary Shelley", "genre": "Gothic", "isbn": "9780141439471", "publicationYear": 1818, "status": "available", "description": "A scientist creates life and then cannot face what he has made." }
+]
