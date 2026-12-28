@@ -1,9 +1,8 @@
 import type { LoginResult } from '../types/auth';
 
-// Fake demo account. NOT a real password. Real passwords must never be in front-end code.
 const DEMO_USERNAME = 'librarian';
 const DEMO_PASSWORD = 'library123';
-const TOKEN_LIFETIME_MS = 10 * 60 * 1000; // the fake token works for 10 minutes
+const TOKEN_LIFETIME_MS = 10 * 60 * 1000; 
 
 function wait(milliseconds: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));

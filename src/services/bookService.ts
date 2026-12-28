@@ -1,10 +1,7 @@
 import type { Book, BookFormData } from '../types/book';
 
-// The ONLY place the JSON file path is written down.
-// BASE_URL makes the path work locally and on GitHub Pages.
 const BOOKS_URL = `${import.meta.env.BASE_URL}data/books.json`;
 
-// Pretend the server takes a moment, so loading spinners are visible.
 function wait(milliseconds: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
 }
@@ -42,5 +39,5 @@ export async function updateBook(book: Book): Promise<Book> {
 
 export async function deleteBook(id: number): Promise<number> {
   await wait(400);
-  return id; // a real server would remove the record here
+  return id; 
 }
