@@ -10,7 +10,6 @@ interface ErrorBoundaryState {
   hasError: boolean;
 }
 
-// Error boundaries must be written as a class: it is the one place React still requires it
 export default class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
   state: ErrorBoundaryState = { hasError: false };
 
